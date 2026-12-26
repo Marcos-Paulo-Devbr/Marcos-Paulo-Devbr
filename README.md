@@ -1,6 +1,8 @@
+<div align="center">
+
 # Marcos Paulo
 
-**Desenvolvedor Front-End | MP Empreendimento**
+**Inteligência Artificial & Automações | Desenvolvedor Full Stack | MP Empreendimento**
 
 </div>
 
@@ -9,45 +11,21 @@
 ```js
 const MarcosPaulo = {
   localização: "Bom Jesus da Lapa, Bahia — Brasil",
-  foco:        "Desenvolvedor Front-End",
-  status:      "Transformando conhecimento em código",
+  foco:        "Inteligência Artificial, Automações & Full Stack",
+  status:      "Transformando conhecimento em código e soluções inteligentes",
   empresa:     "MP Empreendimento",
 
-  stack:  ["HTML", "CSS", "JavaScript"],
-  extras: ["Git", "Linux", "Design", "Automações"],
+  ia_automacao: ["Agentes de IA", "n8n", "Google Gemini", "Engenharia de Prompt"],
+  stack:        ["HTML", "CSS", "JavaScript"],
+  infra_tools:  ["Git", "GitHub", "Linux", "Docker", "Nginx"],
 
   background:  "Professor de Informática — 700+ alunos",
   diferencial: "Comunico tecnologia com clareza",
 
-  mensagem: 
+  mensagem: `
     Cada projeto é uma nova missão.
     Cada bug resolvido, uma vitória.
     E cada linha de código,
     um passo mais perto do objetivo.
-  
-}
-```
-
----
-
-## 🛠️ Tecnologias
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## 📡 Contato
-
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.mpempreende.com.br)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/)*
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-paulo-devbr/)
-
----
-
-<div align="center">
-  <sub>Feito com foco e dedicação por Marcos Paulo</sub>
-</div>
+  `
+};
