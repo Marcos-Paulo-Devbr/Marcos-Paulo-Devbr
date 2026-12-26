@@ -17,7 +17,7 @@ const MarcosPaulo = {
 
   ia_automacao: ["Agentes de IA", "n8n", "Google Gemini", "Engenharia de Prompt"],
   stack:        ["HTML", "CSS", "JavaScript"],
-  infra_tools:  ["Git", "GitHub", "Linux", "Docker", "Nginx"],
+  extras:       ["Git", "GitHub", "Linux", "Docker", "Design", "Automações"],
 
   background:  "Professor de Informática — 700+ alunos",
   diferencial: "Comunico tecnologia com clareza",
